@@ -1,0 +1,5 @@
+{
+  "name": "LearnMate: AI Personalized Course Pathways",
+  "description": "An Agentic AI coach that interacts with students, understands their interests and skill level, and dynamically builds a personalized course roadmap that adapts over time.",
+  "requestFramePermissions": []
+}
